@@ -114,3 +114,17 @@ A good result should not only increase jitter or shimmer. It should also show:
 | Perception | Human listening comparison between original and protected audio |
 
 ---
+
+---
+
+## Experimental Results
+
+| Version | PESQ | STOI | SNR (dB) | CosSim original vs protected | CosSim cloned |
+|---|---|---|---|---|---|
+| Version 3 baseline | 2.13 | 0.85 | 9.55 | 0.675 | 0.669 |
+| WaveUNet (no JS constraint), 2 epochs | 3.84 | 0.99 | 35.24 | 0.791 | 0.714 |
+| WaveUNet (JS), 5 epochs | 3.80 | 1.00* | 34.60 | 0.741 | 0.628 |
+
+Lower cosine similarity means stronger protection. *STOI as recorded (rounded). These runs do not record the similarity of a clone made from unprotected audio, so they do not show a percentage reduction in clone similarity.
+
+Full table: [results/experiments.csv](results/experiments.csv). History: [DEVELOPMENT_LOG.md](DEVELOPMENT_LOG.md).

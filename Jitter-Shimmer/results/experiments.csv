@@ -1,0 +1,8 @@
+Version,Notes,PESQ,STOI,SNR_dB,CosSim_orig_vs_protected,MCD_orig_vs_protected,CosSim_cloned,MCD_cloned,Existing_issues
+Baseline (version 3),3rd script on ver2_3,2.134,0.851,9.55,0.6746,378.53,0.6688,391.22,low protected cossim
+Dataset shift to LibriTTS,-,2.127,0.851,9.58,0.6755,378.71,0.6625,306.66,stats appear misleading for some reason
+Fewer losses,-,2.166,0.848,10.52,0.6878,392.39,0.643,378.1,stats appear misleading for some reason
+WaveUNet (no JS constraint),many degrees of freedom; 2 epochs,3.839,0.993,35.24,0.7907,180.7,0.7139,250.89,"not very related to the problem statement; upper-bound estimate"
+WaveUNet (JS),2 epochs,3.893,1,34.92,0.7816,134.4,0.6642,270.44,background hiss
+WaveUNet (JS),5 epochs (last),3.802,1,34.6,0.7406,112.98,0.6276,277.63,
+WaveUNet (JS),4th,3.992,1,36.24,0.8297,112.58,0.6609,259.62,stats appear misleading for some reason
